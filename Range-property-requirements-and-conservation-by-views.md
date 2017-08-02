@@ -62,6 +62,6 @@ At a later point this information shall be inserted into the individual view's d
 symbol| keyword  | description
 ------|----------|------------
 `r`   | required | this property is required on ranges given as input
-`-`   | lost     | this proporty of the input range is lost in output range
+`-`   | lost     | this property of the input range is lost in output range
 `=`   | preserved| this property is preserved in the output range
 `+`   | added    | this property is added, even if not present on input
