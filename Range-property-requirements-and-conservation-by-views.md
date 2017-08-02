@@ -49,7 +49,7 @@ At a later point this information shall be inserted into the individual view's d
 | `stride`             |           |           |                 |                 |         |
 | `tail`               | r, =      |    =      |      =          |      =          |      =  |
 | `take_exactly`       | r, =      |    =      |      =          |      =          |      +  |
-| `take_while`         |           |           |                 |                 |         |
+| `take_while`         | r, =      |    =      |      =          |      =          |      -  |
 | `take`               |           |           |                 |                 |         |
 | `tokenize`           |           |           |                 |                 |         |
 | `transform`          | r, =      |    =      |      =          |      =          |      =  |
