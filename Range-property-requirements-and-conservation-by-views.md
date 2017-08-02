@@ -50,7 +50,7 @@ At a later point this information shall be inserted into the individual view's d
 | `tail`               | r, =      |    =      |      =          |      =          |      =  |
 | `take_exactly`       | r, =      |    =      |      =          |      =          |      +  |
 | `take_while`         | r, =      |    =      |      =          |      =          |      -  |
-| `take`               |           |           |                 |                 |         |
+| `take`               | r, =      |    =      |      =          |      =          |      -  |
 | `tokenize`           |           |           |                 |                 |         |
 | `transform`          | r, =      |    =      |      =          |      =          |      =  |
 | `unbounded`          |           |           |                 |                 |         |
