@@ -21,7 +21,7 @@ At a later point this information shall be inserted into the individual view's d
 | `drop`               |           |           |                 |                 |         |
 | `empty`              |           |           |                 |                 |         |
 | `filter`             |           |           |                 |                 |         |
-| `for_each`           |           |           |                 |                 |         |
+| `for_each`           | r, =      |   -       |     -           |      -          |      -  |
 | `generate_n`         |           |           |                 |                 |         |
 | `generate`           |           |           |                 |                 |         |
 | `group_by`           |           |           |                 |                 |         |
