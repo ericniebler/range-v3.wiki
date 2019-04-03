@@ -39,7 +39,7 @@ At a later point this information shall be inserted into the individual view's d
 | `repeat`             |           |           |                 |                 |         |
 | `replace_if`         |           |           |                 |                 |         |
 | `replace`            |           |           |                 |                 |         |
-| `reverse`            | r, =      |    =      |      =          |      =          |      =  |
+| `reverse`            | r, =      | r, =      |   r, =          |      =          |      =  |
 | `sample`             |           |           |                 |                 |         |
 | `set_algorithm`      |           |           |                 |                 |         |
 | `single`             |           |           |                 |                 |         |
